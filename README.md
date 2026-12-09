@@ -19,7 +19,9 @@
 
 - `SKILL.md`：可复用的剪辑方法
 - `skill.yaml`：Skill 描述
-- `references/analysis.md`：4 篇文档的完整详细分析，含男女频钩子表、4 种脚本结构、8 个案例数据、Seedance 2.0 demo 和灵感库
+- `references/analysis.md`：4 篇文档的完整详细分析，含男女频钩子表、4 种脚本结构、Seedance 2.0 demo 和灵感库
+- `references/补充分析.md`：四份文档的完整分析与方法论总览，含 7 个客户案例数据、52 部剧 56 条素材结构的实测规律
+- `references/duanmanju-editing-原稿.md`：短漫剧剪辑 Skill 原稿，含 A-D 四种脚本结构、豆包提示词、工具成本、剪辑时间轴、合规质检和裂变 SOP
 
 ## 局限
 
